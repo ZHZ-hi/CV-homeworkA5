@@ -1,0 +1,44 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit cache and local settings
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Temporary office lock files
+~$*.docx
+~$*.doc
+~$*.pptx
+~$*.xlsx
+*.tmp
+
+# Local course materials
+*.docx
+*.doc
+*.ppt
+*.pptx
+*.pdf
+
+# Build and notebook artifacts
+.ipynb_checkpoints/
+
+# Local experiment outputs
+checkpoints/*
+!checkpoints/.gitkeep
+data/*
+!data/.gitkeep
+reports/*
+!reports/.gitkeep
+assets/*
+!assets/.gitkeep

@@ -63,8 +63,8 @@ def run_backprop_demo(
 
     history = [float(loss), float(0.5 * ((new_w_out @ a_hidden + b_out)[0, 0] - target) ** 2)]
     fig, ax = plt.subplots(figsize=(4.5, 3))
-    ax.plot(["更新前", "仅更新输出层后"], history, marker="o", linewidth=2)
-    ax.set_title("损失变化示意")
+    ax.plot(["Before Update", "After Output Update"], history, marker="o", linewidth=2)
+    ax.set_title("Loss Change")
     ax.set_ylabel("Loss")
     ax.grid(alpha=0.25)
     fig.tight_layout()
